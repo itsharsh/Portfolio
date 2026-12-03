@@ -169,7 +169,7 @@ const Profile = ({ user }) => {
   let mantra2 = `"Trust the process. Excellence is the byproduct of consistency, curiosity, and relentless iteration."`;
 
   if (intent === 'hiring') {
-    heroSubline = "Senior Engineer · Identity & Access.";
+    heroSubline = "Full-Stack Software Engineer.";
     heroSummary = "With a proven track record of driving scale and agility—from modernizing complex monoliths at Dhwani RIS to optimizing massive IAM architectures at Chegg. I bring comprehensive end-to-end expertise across modern stacks and robust system architecture.";
     mantraTitle = "Leadership & Scale";
     mantra1 = `"AI might automate tasks and even write code, but true engineering is about the mindset—understanding the deep root of a problem before crafting the solution."`;
@@ -195,7 +195,7 @@ const Profile = ({ user }) => {
   const HeroSection = (
     <Grid className="fade-in" style={{ marginBottom: '4rem', alignItems: 'center' }}>
       <Column lg={8} md={8} sm={4} style={{ marginBottom: '2rem' }}>
-        <StatusPill>Senior Engineer · Identity &amp; Access</StatusPill>
+        <StatusPill>Full-Stack Software Engineer</StatusPill>
         <HeroHeadline>
           {user.basics.name.split(' ')[0]}.
           <span>{heroSubline}</span>
