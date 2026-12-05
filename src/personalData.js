@@ -21,6 +21,28 @@ export const personalData = {
 
   // Extra projects user mentioned they are working on, to show in Projects grid until GitConnected is updated
   pendingProjects: [
+    // Repos below are private, so no githubUrl: the card shows Live Demo only.
+    {
+      name: "Paisify",
+      summary: "India-first personal finance app that brings four apps into one: Track (accounts, budgets, SMS and statement capture with duplicate-free auto-merge), Split (groups, trips, UPI settle-up), Plan (income allocation, sinking funds, FI gap) and Wealth. Offline-first with on-device sync, money stored as integer paise, all business logic in a shared, unit-tested core.",
+      category: "Systems",
+      website: "https://paisify.itsharsh.com",
+      languages: ["REACT NATIVE", "EXPO", "TYPESCRIPT", "NODE.JS", "POSTGRESQL", "POWERSYNC"]
+    },
+    {
+      name: "Mangal Aayojan",
+      summary: "India-first wedding planning app: guest lists per function (Haldi, Mehendi, Sangeet, Wedding, Reception), one-tap personal WhatsApp invites per household, live replies and headcount, and wedding services in one place. Built for non-tech-savvy families, with all guest and count logic in a fully tested core package.",
+      category: "Frontend",
+      website: "https://mangal-aayojan.itsharsh.com",
+      languages: ["REACT", "TYPESCRIPT", "ESBUILD", "NODE.JS"]
+    },
+    {
+      name: "Kulnama",
+      summary: "India-first family directory: an org-chart view of your family showing how each relative is related to you in Hindi and English (Chacha, Bua, Mama, Mausi), profile cards, and reminders for birthdays and anniversaries. One web and phone codebase, driven by a single tested relation engine.",
+      category: "Frontend",
+      website: "https://kulnama.itsharsh.com",
+      languages: ["REACT NATIVE", "EXPO ROUTER", "REACT NATIVE WEB", "TYPESCRIPT"]
+    },
     {
       name: "Rent Management Android App",
       summary: "A comprehensive rent management application for Android. Features include automated reminders, payment tracking, and multi-property management.",
